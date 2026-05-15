@@ -146,4 +146,12 @@ public class AuthorizationController : ControllerBase
         }
         return Ok(menu);
     }
+
+    [HttpGet("verify-role")]
+    [Authorize]
+    public IActionResult VerifyRole()
+    {
+        var role = User.FindFirst(System.Security.Claims.ClaimTypes.Role)?.Value;
+        return Ok(new { Role = role });
+    }
 }
