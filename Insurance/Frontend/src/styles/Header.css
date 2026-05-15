@@ -1,0 +1,81 @@
+.app-header {
+    height: 90px !important;
+    padding: 0 30px !important; 
+    background: #001529 !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    line-height: normal !important;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.logo-icon {
+    font-size: 36px !important;
+    color: #fff;
+}
+
+.logo-text {
+    color: #fff;
+    font-weight: 300;
+    font-size: 26px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.auth-icon-button {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    width: 60px !important;
+    height: 60px !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: all 0.3s ease !important;
+    padding: 0 !important;
+    
+    transform: translateY(4px); 
+}
+
+.auth-icon-button:hover {
+    color: #fff !important;
+    transform: translateY(4px) scale(1.1);
+    background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.large-header-icon {
+    font-size: 32px !important;
+    line-height: 1 !important;
+}
+
+.user-display-name {
+    color: #fff;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-right: 15px;
+    font-weight: 300;
+    transform: translateY(2px);
+}

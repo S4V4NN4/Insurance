@@ -1,0 +1,71 @@
+.auth-page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 90px);
+    background-color: #eaecf0;
+    padding: 40px 20px;
+}
+
+.auth-card {
+    background: #fff;
+    border-radius: 48px !important;
+    padding: 60px 50px !important;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.04);
+    border: none !important;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.auth-title {
+    font-size: 42px !important;
+    font-weight: 850 !important;
+    margin-bottom: 8px !important;
+    letter-spacing: -1px;
+}
+
+.auth-subtitle {
+    color: #8c8c8c !important;
+    font-size: 16px !important;
+}
+
+.auth-input-field.ant-input-affix-wrapper,
+.auth-input-field.ant-input,
+.auth-input-field.ant-select .ant-select-selector {
+    height: 54px !important;
+    border-radius: 16px !important;
+    border: 1px solid #d9d9d9 !important;
+    background-color: #fff !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.auth-input-field input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px white inset !important;
+    -webkit-text-fill-color: #262626 !important;
+}
+
+.auth-action-btn {
+    height: 54px !important;
+    border-radius: 16px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    margin-top: 10px;
+    background: #1890ff !important;
+}
+
+.auth-footer-text {
+    text-align: center;
+    margin-top: 24px;
+    color: #8c8c8c;
+}
+
+.auth-footer-text a {
+    color: #1890ff;
+    font-weight: 500;
+}
